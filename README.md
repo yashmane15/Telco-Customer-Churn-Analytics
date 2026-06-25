@@ -225,22 +225,6 @@ The dashboard will open at `http://localhost:8501`
 
 ---
 
-## 📚 Interview Q&A Preparation
-
-### Q: Why is recall more important than accuracy for churn prediction?
-**A:** In churn prediction, false negatives (missing customers who will churn) are far more costly than false positives. A false negative means we lose a customer we could have saved. Accuracy can be misleading with imbalanced datasets (73.5% retained vs 26.5% churned). A model predicting "no churn" for everyone would be 73.5% accurate but completely useless.
-
-### Q: What was the most surprising finding?
-**A:** The electronic check payment method had a 45.3% churn rate — nearly 3x higher than credit card automatic payments. This suggests payment friction is a significant driver of churn, not just service quality. The hypothesis is that customers using electronic checks may be less tech-savvy or experience more payment issues, leading to frustration and churn.
-
-### Q: How would you measure the success of retention strategies?
-**A:** I would track: (1) Churn rate reduction month-over-month, (2) Customer lifetime value increase, (3) Contract upgrade rate from month-to-month to annual, (4) Net Promoter Score changes, (5) Revenue retention rate, and (6) Customer satisfaction scores post-intervention.
-
-### Q: How did you handle the class imbalance?
-**A:** I used class_weight='balanced' in scikit-learn models, which automatically adjusts weights inversely proportional to class frequencies. For tree-based models, this helps the model pay more attention to the minority class (churned customers). I also evaluated using stratified cross-validation to ensure each fold maintains the same class distribution.
-
----
-
 ## 📧 Contact
 
 For questions or collaboration, please reach out via:
