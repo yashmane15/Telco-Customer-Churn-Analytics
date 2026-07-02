@@ -228,7 +228,7 @@ The dashboard will open at `http://localhost:8501`
 ## 📧 Contact
 
 For questions or collaboration, please reach out via:
-- LinkedIn: [Your Profile]
+- LinkedIn: [[Your Profile]](https://www.linkedin.com/in/yash-mane-21a81140a/)
 - Email: [Your Email]
 - Portfolio: [Your Portfolio URL]
 
